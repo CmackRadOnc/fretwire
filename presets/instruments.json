@@ -1,0 +1,153 @@
+{
+  "defaults": {
+    "scale_soft_limit_up": 1.2,
+    "scale_soft_limit_down": 0.9,
+    "scale_post_limit_damping": 0.55,
+    "body_scaling_weights": {
+      "length_in": 0.33,
+      "lower_bout_in": 0.18,
+      "upper_bout_in": 0.18,
+      "waist_in": 0.2,
+      "thickness_in": 0.0,
+      "upper_horn_reach_in": 0.45,
+      "lower_horn_reach_in": 0.24
+    },
+    "neck_scaling_weights": {
+      "heel_width_in": 0.1,
+      "headstock_length_in": 0.2,
+      "headstock_width_in": 0.08
+    }
+  },
+  "presets": {
+    "strat": {
+      "name": "Strat-style baseline",
+      "instrument_class": "guitar",
+      "body_profile": "strat",
+      "headstock_profile": "strat_6_inline",
+      "strings": 6,
+      "scale_length_in": 25.5,
+      "nut_width_in": 1.65,
+      "bridge_string_spacing_in": 2.08,
+      "fret_count": 22,
+      "neck_joint_fret": 16,
+      "body_base": {
+        "length_in": 18.25,
+        "lower_bout_in": 12.75,
+        "upper_bout_in": 11.0,
+        "waist_in": 8.85,
+        "thickness_in": 1.75,
+        "upper_horn_reach_in": 7.5,
+        "lower_horn_reach_in": 6.15
+      },
+      "neck_base": {
+        "heel_width_in": 2.1875,
+        "headstock_length_in": 7.6,
+        "headstock_width_in": 3.0
+      }
+    },
+    "p_bass": {
+      "name": "P-Bass-style baseline",
+      "instrument_class": "bass",
+      "body_profile": "p_bass",
+      "headstock_profile": "p_bass_4_inline",
+      "strings": 4,
+      "scale_length_in": 34.0,
+      "nut_width_in": 1.625,
+      "bridge_string_spacing_in": 2.25,
+      "fret_count": 20,
+      "neck_joint_fret": 16,
+      "body_base": {
+        "length_in": 20.25,
+        "lower_bout_in": 13.5,
+        "upper_bout_in": 12.1,
+        "waist_in": 9.55,
+        "thickness_in": 1.75,
+        "upper_horn_reach_in": 8.75,
+        "lower_horn_reach_in": 6.8
+      },
+      "neck_base": {
+        "heel_width_in": 2.5,
+        "headstock_length_in": 10.1,
+        "headstock_width_in": 3.55
+      }
+    },
+    "tele": {
+      "name": "Tele-style baseline",
+      "instrument_class": "guitar",
+      "body_profile": "tele",
+      "headstock_profile": "tele_6_inline",
+      "strings": 6,
+      "scale_length_in": 25.5,
+      "nut_width_in": 1.65,
+      "bridge_string_spacing_in": 2.125,
+      "fret_count": 21,
+      "neck_joint_fret": 16,
+      "body_base": {
+        "length_in": 17.8,
+        "lower_bout_in": 12.5,
+        "upper_bout_in": 11.1,
+        "waist_in": 9.0,
+        "thickness_in": 1.75,
+        "upper_horn_reach_in": 6.6,
+        "lower_horn_reach_in": 6.2
+      },
+      "neck_base": {
+        "heel_width_in": 2.1875,
+        "headstock_length_in": 7.15,
+        "headstock_width_in": 3.35
+      }
+    },
+    "offset": {
+      "name": "Offset-style baseline",
+      "instrument_class": "guitar",
+      "body_profile": "offset",
+      "headstock_profile": "strat_6_inline",
+      "strings": 6,
+      "scale_length_in": 25.5,
+      "nut_width_in": 1.65,
+      "bridge_string_spacing_in": 2.1,
+      "fret_count": 22,
+      "neck_joint_fret": 16,
+      "body_base": {
+        "length_in": 19.3,
+        "lower_bout_in": 13.2,
+        "upper_bout_in": 11.8,
+        "waist_in": 9.2,
+        "thickness_in": 1.75,
+        "upper_horn_reach_in": 8.2,
+        "lower_horn_reach_in": 6.4
+      },
+      "neck_base": {
+        "heel_width_in": 2.1875,
+        "headstock_length_in": 7.6,
+        "headstock_width_in": 3.0
+      }
+    },
+    "j_bass": {
+      "name": "J-Bass-style baseline",
+      "instrument_class": "bass",
+      "body_profile": "j_bass",
+      "headstock_profile": "j_bass_4_inline",
+      "strings": 4,
+      "scale_length_in": 34.0,
+      "nut_width_in": 1.5,
+      "bridge_string_spacing_in": 2.25,
+      "fret_count": 20,
+      "neck_joint_fret": 16,
+      "body_base": {
+        "length_in": 20.4,
+        "lower_bout_in": 13.4,
+        "upper_bout_in": 12.0,
+        "waist_in": 9.3,
+        "thickness_in": 1.75,
+        "upper_horn_reach_in": 8.95,
+        "lower_horn_reach_in": 6.7
+      },
+      "neck_base": {
+        "heel_width_in": 2.45,
+        "headstock_length_in": 10.4,
+        "headstock_width_in": 3.4
+      }
+    }
+  }
+}

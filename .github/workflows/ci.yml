@@ -1,0 +1,44 @@
+name: Fretwire CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  python-tests:
+    name: Python ${{ matrix.python-version }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run regression tests
+        run: python -m unittest discover -s tests -v
+      - name: Smoke-test JSON and CSV generation
+        run: |
+          python guitar_builder.py --spec examples/strat_to_bass.json --format json > /dev/null
+          python guitar_builder.py --preset tele --format csv > /dev/null
+
+  windows-parity:
+    name: Windows PowerShell parity
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Run regression and cross-runtime parity tests
+        run: python -m unittest discover -s tests -v
+      - name: Smoke-test the execution-policy-safe PowerShell entry point
+        shell: powershell
+        run: |
+          powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\guitar_builder.ps1 -Spec .\examples\tele_strat_hybrid.json -Format json | Out-Null
+          powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\guitar_builder.ps1 -Preset p_bass -Format csv | Out-Null

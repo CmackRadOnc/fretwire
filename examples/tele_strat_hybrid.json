@@ -1,0 +1,13 @@
+{
+  "preset": "tele",
+  "name": "Tele body with Strat headstock",
+  "instrument_class": "guitar",
+  "body_profile": "tele",
+  "headstock_profile": "strat_6_inline",
+  "strings": 6,
+  "scale_length_in": 25.5,
+  "nut_width_in": 1.65,
+  "bridge_string_spacing_in": 2.125,
+  "fret_count": 21,
+  "neck_joint_fret": 16
+}

@@ -1,0 +1,11 @@
+{
+  "preset": "strat",
+  "name": "Strat-inspired bass conversion",
+  "instrument_class": "bass",
+  "strings": 4,
+  "scale_length_in": 34.0,
+  "nut_width_in": 1.625,
+  "bridge_string_spacing_in": 2.25,
+  "fret_count": 20,
+  "neck_joint_fret": 16
+}
